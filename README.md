@@ -1,6 +1,6 @@
-# Go Todo App
+# FlowForge 
 
-A todo application built with hexagonal architecture, gRPC, and grpc-gateway.
+##Distributed Workflow & task orchestration Platform built with hexagonal architecture, gRPC, and grpc-gateway.
 
 ## Table of Contents
 - [Preview](#preview)
