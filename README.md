@@ -3,19 +3,12 @@
 Distributed Workflow & task orchestration Platform built with hexagonal architecture, gRPC, and grpc-gateway.
 
 ## Table of Contents
-- [Preview](#preview)
 - [Key Technologies](#key-technologies)
 - [System Architecture](#system-architecture)
 - [Hexagonal Architecture](#hexagonal-architecture-ports--adapters)
 - [Quick Start](#quick-start)
 - [Feature Addition Workflow](#feature-addition-workflow)
 - [Dev Commands](#dev-commands)
-
-## Preview
-
-![Preview 1](docs/ss/1.png)
-![Preview 2](docs/ss/2.png)
-![Preview 3](docs/ss/3.png)
 
 ## Key Technologies
 - Core: Go 1.22+, strict Hexagonal Architecture.
